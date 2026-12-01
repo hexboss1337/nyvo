@@ -1,7 +1,7 @@
 # nyvo-tests
 
 Les tests d'entrée de ma future école.
-Un binaire par niveau, ce sont ceux du site. linux/amd64, statiques.
+Un binaire par niveau, ce sont ceux du site, linux/amd64, statiques.
 
 ## Utilisation
 
